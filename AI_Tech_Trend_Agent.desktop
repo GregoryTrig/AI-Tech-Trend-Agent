@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=AI Tech Trend Agent
+Comment=Top 20 trending tech topics from the last 10 days
+Exec=/bin/bash "/home/gregory/Έγγραφα/Develop/AI DB searcher/launch.sh"
+Icon=applications-science
+Path=/home/gregory/Έγγραφα/Develop/AI DB searcher
+Terminal=false
+Categories=Utility;Science;
+StartupNotify=true
